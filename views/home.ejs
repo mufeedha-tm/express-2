@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+       product list
+    </title>
+</head>
+
+<body>
+    <h1>Product List</h1>
+    <ul>
+        <% products.forEach(function(product) {%>
+            <li>
+                <span><%= product.name %></span>
+                <span><%= product.price %></span>
+                <span><%= product.description %></span>
+                <img src="/uploads/<%= product.image %>" width="80px" alt="<%= product.name %>">
+                <a href="/products/edit-product/<%= product._id %>">Edit</a>
+            </li>
+        <% })%>
+    </ul>
+</body>
+
+</html>

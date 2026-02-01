@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Edit products</h1>
+
+    <form action="/products/edit-product" method="POST" enctype="multipart/form-data">
+        <label>Product Name:</label>
+        <input type="text" name="name" value="<%= product.name %>" id=""> <br> <br>
+
+        <label>Product price</label>
+        <input type="number" name="price" value="<%= product.price %>" id=""> <br> <br>
+
+        <label>Product description</label>
+        <textarea type="text" name="description" id=""><%= product.description %></textarea> <br> <br>
+
+        <label> Product image</label>
+        <img src="/uploads/<%= product.image %>" alt="" width="200px">
+        <input type="file" name="image" id=""> <br>  <br>
+
+        <button type="submit">Update Product</button>
+    </form>
+</body>
+</html>
